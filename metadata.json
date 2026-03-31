@@ -1,0 +1,5 @@
+{
+  "name": "GeoShape Studio",
+  "description": "Natural Language Shapefile and GeoJSON Creator. Create, edit, and export geographic data using simple commands.",
+  "requestFramePermissions": []
+}
